@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-092806-D397-ThompsonQuasiIsometricSquare",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9ca49a20686f0705e850f7cfbfa7ddc5756cef0fd71f0080a7b3ab6945df1e93",
+      "source": {
+        "revision": "9f867c09ac06c0c04d0fee4aa2dbf2f1b51c6af6",
+        "path": "README.md",
+        "sha256": "3c87e4c64c849e14f3bd96585097bd2b63d462eabe238ff1002beb2a00eb46f2",
+        "authors": [
+          "M. Bridson"
+        ],
+        "locator": "Kourovka Notebook Problem 21.145, line 1, statement.text, version 1, part (b)",
+        "prior_credit": "M. Bridson posed this question, recorded by M. C. B. Zaremsky in the Kourovka Notebook. Yuya Kodama proved that F quasi-retracts onto its direct square."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is Thompson's group $F$ quasi-isometric to $F\\times F$ with the word metrics of finite generating sets?",
+          "title": "Is Thompson’s group F quasi-isometric to its direct square?",
+          "value": "An answer would decide whether taking the direct product with a second copy of F preserves the large-scale geometry of F."
+        },
+        "zh": {
+          "statement": "对有限生成集诱导的词距离，Thompson 群 $F$ 与 $F\\times F$ 是否拟等距？",
+          "title": "Thompson 群 F 与它的直积平方是否拟等距？",
+          "value": "答案将判明与另一个 F作直积是否保持 F 的大尺度几何。"
+        }
+      }
+    }
+  }
 }
