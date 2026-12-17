@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The relators are imposed in the group quotient and the identity is the image of the empty word.",
+      "clause": "ambient",
+      "conclusion": "The proposition concerns the presented group as the source of the quasi-isometry.",
+      "definitions": "The two-generator presented group imposes precisely the two commutator relators printed by Corwin and collaborators.",
+      "dependencies": "Mathlib.GroupTheory.PresentedGroup supplies the free group and its quotient by relators.",
+      "hypotheses": "The generator words match the relators in the first displayed presentation of the cited article.",
+      "nonvacuity": "The images of the two generators give a finite generating set for the presented group.",
+      "quantifiers": "Both clauses fix Thompson's group before choosing any distance functions or comparison maps.",
+      "scope_and_credit": "Corwin and collaborators record the presentation used to represent the group in both clauses.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The target includes pairs in which one coordinate is the identity.",
+      "clause": "product",
+      "conclusion": "The comparison map must have coarsely dense image in the direct square.",
+      "definitions": "Both copies use the same two-generator presentation and the operation is componentwise.",
+      "dependencies": "Mathlib's product group structure implements the componentwise multiplication and inverse.",
+      "hypotheses": "The finite word metric used for the product ranges over generator sets of the whole product.",
+      "nonvacuity": "A pair of finite generating sets for the factors supplies generators for the direct square.",
+      "quantifiers": "The target group is fixed as a direct product of two copies of the presented Thompson group.",
+      "scope_and_credit": "This is the exact pair of factors in Notebook paragraph 1371.3, part (b).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A distance of zero forces the word to be empty and the two points to coincide.",
+      "clause": "metrics",
+      "conclusion": "This forces each assigned distance to equal the least length of a word joining the two points.",
+      "definitions": "For every threshold the distance bound is equivalent to an expression for the group difference using a word of at most that length.",
+      "dependencies": "The list product and natural length give finite word expressions over the group operations.",
+      "hypotheses": "The words use members of the finite set together with their inverses and can represent any pairwise difference.",
+      "nonvacuity": "The presented group and both direct products are finitely generated and admit these word metrics.",
+      "quantifiers": "The proposition chooses one natural valued distance function and finite generator set for each group.",
+      "scope_and_credit": "Finite word metrics are the setting of Bridson's question and Kodama's Section 2.2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The coinciding pair has image distance zero, which satisfies the bound.",
+      "clause": "upper",
+      "conclusion": "The image distance is bounded above by the scaled original distance plus the additive allowance.",
+      "definitions": "The image distance is measured using the selected target word metric.",
+      "dependencies": "Natural arithmetic suffices for these distances and constants can be enlarged to natural numbers.",
+      "hypotheses": "The multiplicative constant is a positive natural number and the additive constant is nonnegative.",
+      "nonvacuity": "The identity map of any one finitely generated word metric space verifies the upper condition with factor one.",
+      "quantifiers": "A single multiplicative bound and additive bound apply to all ordered pairs in the source.",
+      "scope_and_credit": "The estimate expresses the coarse Lipschitz inequality used in the question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If two points share an image, their original distance is at most the additive bound.",
+      "clause": "lower",
+      "conclusion": "The original distance is at most the scaled image distance plus the common additive allowance.",
+      "definitions": "The target uses the equivalent lower estimate expressed as a bound on the original distance.",
+      "dependencies": "Multiplying by the positive constant and enlarging additive bounds preserves the usual definition.",
+      "hypotheses": "The multiplicative bound is at least one, so rearranging this inequality gives a positive reciprocal slope.",
+      "nonvacuity": "The identity map verifies the lower inequality with factor one and additive bound zero.",
+      "quantifiers": "The same constants work for every pair and for the upper and lower estimates.",
+      "scope_and_credit": "The lower distance estimate encodes coarse injectivity for the word metrics.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An additive bound of zero gives ordinary surjectivity because zero distance means equality.",
+      "clause": "density",
+      "conclusion": "The condition supplies the quasi-isometry requirement beyond the two quasi-isometric embedding bounds.",
+      "definitions": "This is coarse surjectivity, expressed using distance from a point in the image.",
+      "dependencies": "The target distance function previously selected is used to measure the radius from the image.",
+      "hypotheses": "The map is an arbitrary function between the two group types.",
+      "nonvacuity": "The identity map on one word metric space satisfies this condition with distance zero.",
+      "quantifiers": "Every point of the target must have a source point within the same uniform additive bound.",
+      "scope_and_credit": "Kodama's quasi-retractions supply information on embeddings and leave this density requirement open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7cab6ff570eddfe2e8dd2ddaf121f7e1edeecd2bbb524331e16283178c020e59",
+  "repository": "lean4human/L4H-20261217-092806-D397-ThompsonQuasiIsometricSquare",
+  "reviewer_operation": "site-review-nK83EEiknAMIZ-5sYwAiWY4pJuDk92eVuGT-XZd756A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Notebook paragraph 1371.3 asks whether Thompson's group is quasi-isometric to its direct square. The target uses the same group in each factor. Its lower and upper word-distance estimates and uniform image-density condition capture all parts of a quasi-isometry. Kodama's Theorem 3.6 supplies a quasi-retraction onto the square, which gives a quasi-isometric embedding of the square in Thompson's group.",
+  "source_digest": "3c87e4c64c849e14f3bd96585097bd2b63d462eabe238ff1002beb2a00eb46f2",
+  "target_id": "proposition"
+}
